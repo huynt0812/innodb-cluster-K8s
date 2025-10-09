@@ -1,3 +1,7 @@
+Architecture:
+
+![architecture](/images/architecture.png)
+
 We can use kubectl to apply raw manifest files to deploy MySQL Operator on Kubernetes
 
 1. First install the Custom Resource Definition (CRD) used by MySQL Operator for Kubernetes
